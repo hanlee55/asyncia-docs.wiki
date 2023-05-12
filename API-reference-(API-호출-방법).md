@@ -50,7 +50,7 @@ https://platform.openai.com/docs/api-reference/chat/create#chat/create-messages
 
 `[{"role": "user", "content": "Hello? How are you"}]`
 
-### Other (Optional)
+### option (Optional)
 
 Type: Object, Dict
 
@@ -63,13 +63,13 @@ OpenAi API에서 Request body로 넣을 수 있지만 위에 나열되어 있지
 #### Example
 
 ```
-{
+"option": {
     "temperature": 0.2,
     "top_p": 0.5,
 }
 ```
 
-### userdata
+### userdata (Optional)
 
 Type: array
 
@@ -82,15 +82,15 @@ Webhook으로 처리 결과를 받을 때 돌려받을 body data를 지정할 �
 
 #### Example
 
-`[["body_key1", "value1"], ["body_key2","value2"], ["body_key3", "value3"]]`
+`"userdata" = [["body_key1", "value1"], ["body_key2","value2"], ["body_key3", "value3"]]`
 
-### userheader
+### userheader (Optional)
 
 userdata 와 동일하지만 해당 값을 header로 보냅니다.
 
 #### Example
 
-`[["header_key1", "value1"], ["header_key2","value2"], ["header_key3", "value3"]]`
+`"userheader" = [["header_key1", "value1"], ["header_key2","value2"], ["header_key3", "value3"]]`
 
 ## Request Example
 
